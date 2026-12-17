@@ -1,0 +1,14 @@
+# Python
+__pycache__/
+*.pyc
+
+# medidas geradas ao rodar
+resultados/
+*.wav
+
+# Unity (caso o projeto inteiro entre um dia)
+Library/
+Temp/
+Logs/
+obj/
+UserSettings/
